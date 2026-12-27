@@ -1,0 +1,132 @@
+{
+ "big.meow": {
+  "category": "hostile",
+  "sounds": [
+   "big/meow1",
+   "big/meow2",
+   "big/meow3"
+  ]
+ },
+ "big.hurt": {
+  "category": "hostile",
+  "sounds": [
+   "big/hurt1",
+   "big/hurt2"
+  ]
+ },
+ "big.death": {
+  "category": "hostile",
+  "sounds": [
+   "big/death1"
+  ]
+ },
+ "cube.meow": {
+  "category": "hostile",
+  "sounds": [
+   "cube/meow1",
+   "cube/meow2",
+   "cube/meow3"
+  ]
+ },
+ "cube.hurt": {
+  "category": "hostile",
+  "sounds": [
+   "cube/hurt1",
+   "cube/hurt2"
+  ]
+ },
+ "cube.death": {
+  "category": "hostile",
+  "sounds": [
+   "cube/death1"
+  ]
+ },
+ "muffin.meow": {
+  "category": "hostile",
+  "sounds": [
+   "muffin/meow1",
+   "muffin/meow2",
+   "muffin/meow3"
+  ]
+ },
+ "muffin.hurt": {
+  "category": "hostile",
+  "sounds": [
+   "muffin/hurt1",
+   "muffin/hurt2"
+  ]
+ },
+ "muffin.death": {
+  "category": "hostile",
+  "sounds": [
+   "muffin/death1"
+  ]
+ },
+ "big.roar": {
+  "category": "hostile",
+  "sounds": [
+   "big/roar1"
+  ]
+ },
+ "cube.teleport": {
+  "category": "hostile",
+  "sounds": [
+   "cube/teleport1"
+  ]
+ },
+ "cube.energy": {
+  "category": "hostile",
+  "sounds": [
+   "cube/energy1"
+  ]
+ },
+ "cube.transform": {
+  "category": "neutral",
+  "sounds": [
+   "cube/transform1"
+  ]
+ },
+ "muffin.throw": {
+  "category": "hostile",
+  "sounds": [
+   "muffin/throw1"
+  ]
+ },
+ "summon": {
+  "category": "player",
+  "sounds": [
+   "summon1"
+  ]
+ },
+ "soldier.hurt": {
+  "category": "hostile",
+  "sounds": [
+   "soldier/hurt1",
+   "soldier/hurt2"
+  ]
+ },
+ "soldier.death": {
+  "category": "hostile",
+  "sounds": [
+   "soldier/death1"
+  ]
+ },
+ "sword.shot": {
+  "category": "player",
+  "sounds": [
+   "sword/shot1"
+  ]
+ },
+ "sword.shield": {
+  "category": "player",
+  "sounds": [
+   "sword/shield1"
+  ]
+ },
+ "portal.open": {
+  "category": "block",
+  "sounds": [
+   "portal/open1"
+  ]
+ }
+}

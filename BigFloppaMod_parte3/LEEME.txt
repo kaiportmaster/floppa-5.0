@@ -1,0 +1,37 @@
+BIG FLOPPA MOD - entrega 5 (Muffin Cat completo, jefes mas fuertes, estructuras grandes).
+Sin compilar con Forge ni probar en el juego. Solo la generacion de las 3 estructuras se probo en un mundo simulado.
+
+IMPORTANTE: borra la carpeta DIM42 (celdas nuevas de 128x128) y vuelve a invocar los jefes antiguos:
+conservan la vida y el dano viejos.
+
+COMO COMPILAR
+1. Descarga el "starter package" de github.com/GTNewHorizons/ExampleMod1.7.10 (seccion Releases) y descomprimelo.
+2. Borra su carpeta src y copia la carpeta src de este zip.
+3. En gradle.properties cambia:
+     modName = Big Floppa Mod
+     modId = floppamod
+     modGroup = com.bigfloppa.mod
+     generateGradleTokenClass =
+4. Abre una terminal en esa carpeta:
+     git init
+     git add .
+     git commit -m "inicio"
+     gradlew build        (en Linux/Mac: ./gradlew build)
+5. El mod queda en build/libs. Usa el .jar que NO termine en -dev ni -sources.
+
+COMO PROBAR (mundo creativo con trucos, dificultad distinta de Pacifico)
+- Portal: marco de ladrillos de piedra 4x5 y clic derecho con pastel.
+- /floppa : coordenadas de las estructuras mas cercanas (usa /tp).
+  Usa chunks nuevos: borra la carpeta DIM42 del mundo si ya habias entrado.
+- /summon floppamod.BigFloppa (tambien FloppaCube, MuffinCat, FloppaMinecraft).
+- Objetos en la pestana creativa "Big Floppa Mod".
+
+CONTROLES
+- Espada: clic derecho dispara; agacharse con ella en la mano protege y regenera.
+- Baston: clic derecho invoca 4 Muffin Cats (2 min, recarga 150 s).
+- Floppa Cube domado: clic derecho sentar/levantar; agachado + clic derecho cambia tamano;
+  clic derecho con la armadura en la mano la equipa.
+- Armadura: 4 pelajes + 2 lingotes de hierro (fila: pelaje-hierro-pelaje / pelaje-vacio-pelaje / pelaje-hierro-pelaje).
+
+- Companero: se recupera solo; con pescado cura mas. Te sigue entre dimensiones si no esta sentado.
+- Estructuras nuevas solo en chunks nuevos (borra la carpeta DIM42).

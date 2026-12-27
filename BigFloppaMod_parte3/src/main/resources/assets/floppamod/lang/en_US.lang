@@ -1,0 +1,13 @@
+tile.floppaPortal.name=Portal Floppa
+item.big_floppa_sword.name=Big Floppa Sword
+item.cake_staff.name=Cake Staff
+item.floppa_fur.name=Pelaje Floppa
+item.cube_armor.name=Armadura de Floppa Cube
+itemGroup.floppamod=Big Floppa Mod
+entity.floppamod.FloppaMinecraft.name=Floppa Minecraft
+entity.floppamod.BigFloppa.name=Big Floppa
+entity.floppamod.FloppaCube.name=Floppa Cube
+entity.floppamod.MuffinCat.name=Muffin Cat
+tile.energy_device.name=Energy Device
+entity.floppamod.MiniMuffin.name=Mini Muffin
+entity.floppamod.HealCake.name=Healing Cake
